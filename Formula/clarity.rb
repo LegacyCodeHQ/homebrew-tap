@@ -1,26 +1,26 @@
 class Clarity < Formula
   desc "CLI tool for analyzing and visualizing dependency graphs"
   homepage "https://github.com/LegacyCodeHQ/clarity-cli"
-  version "0.36.1"
+  version "0.37.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/LegacyCodeHQ/clarity-cli/releases/download/v0.36.1/clarity_0.36.1_darwin_arm64.tar.gz"
-      sha256 "83f3f1a9adfba36f07e8f90e266bcdccb4993beb9bbcf2337723bd5669de183f"
+      url "https://github.com/LegacyCodeHQ/clarity-cli/releases/download/v0.37.0/clarity_0.37.0_darwin_arm64.tar.gz"
+      sha256 "471c8c5d02c979b8b0af75a5f51d89e02b5383e8c3db943e2e7de0aa2d11ab49"
     else
-      url "https://github.com/LegacyCodeHQ/clarity-cli/releases/download/v0.36.1/clarity_0.36.1_darwin_amd64.tar.gz"
-      sha256 "d1bfc624db95f082c8ff017e26423ac558805243b5b8c90e1fc235f62f28f550"
+      url "https://github.com/LegacyCodeHQ/clarity-cli/releases/download/v0.37.0/clarity_0.37.0_darwin_amd64.tar.gz"
+      sha256 "b1354681345c2a8a37b84b0561ebf787d0b56c412bd220d2c85125cb38490596"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/LegacyCodeHQ/clarity-cli/releases/download/v0.36.1/clarity_0.36.1_linux_arm64.tar.gz"
-      sha256 "110785a3821d62cfe9053fbb1182d3d0ed81d54a624195813cdc41dabe899f60"
+      url "https://github.com/LegacyCodeHQ/clarity-cli/releases/download/v0.37.0/clarity_0.37.0_linux_arm64.tar.gz"
+      sha256 "6338eff6a69394663d15b12e11ae8003db8aadb165e34c94712fdd90cb89b40f"
     else
-      url "https://github.com/LegacyCodeHQ/clarity-cli/releases/download/v0.36.1/clarity_0.36.1_linux_amd64.tar.gz"
-      sha256 "9655334f6a2ee8622935b817bef5711484eca6f9a56afc19fe735a1d48ef04de"
+      url "https://github.com/LegacyCodeHQ/clarity-cli/releases/download/v0.37.0/clarity_0.37.0_linux_amd64.tar.gz"
+      sha256 "02b8098c4a6c7d8932f75cba0604f0507c3e050f641c5f42a25d7b5030befac6"
     end
   end
 
